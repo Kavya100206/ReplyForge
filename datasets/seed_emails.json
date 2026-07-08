@@ -1,0 +1,122 @@
+[
+  {
+    "id": "seed_001",
+    "category": "refund_billing",
+    "sentiment": "frustrated",
+    "urgency": "high",
+    "incoming_email": "Hi, I was charged twice for my subscription last month. I need a refund for the duplicate charge immediately. My account is premium and this is unacceptable.",
+    "gold_reply": "Hi there,\n\nThank you for reaching out, and I sincerely apologize for the duplicate charge — that's completely unacceptable and I understand your frustration.\n\nI've located your account and can confirm the duplicate transaction on your premium subscription. I'm initiating a full refund for the duplicate charge right now. You should see it reflected within 3-5 business days depending on your bank.\n\nI've also added a note to your account to prevent this from happening again. If you don't see the refund within 7 days, please reply to this email and we'll escalate immediately.\n\nAgain, I'm truly sorry for the inconvenience. Is there anything else I can help you with?\n\nBest regards,\nSupport Team"
+  },
+  {
+    "id": "seed_002",
+    "category": "bug_report",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "incoming_email": "The export to CSV feature in the dashboard doesn't seem to be working. When I click Export, nothing happens. I'm using Chrome on Windows 11.",
+    "gold_reply": "Hi,\n\nThank you for reporting this — we're sorry the CSV export isn't working as expected.\n\nWe've been able to reproduce the issue in Chrome on Windows 11 and our engineering team has a fix in progress. In the meantime, here's a workaround: right-click on the data table and select 'Save as' to export the raw data.\n\nWe expect to release the fix in our next update, scheduled for later this week. I'll follow up with you directly once it's deployed.\n\nThank you for taking the time to report this — it genuinely helps us improve.\n\nBest,\nTechnical Support"
+  },
+  {
+    "id": "seed_003",
+    "category": "shipping_delay",
+    "sentiment": "worried",
+    "urgency": "high",
+    "incoming_email": "My order #ORD-8821 was supposed to arrive 3 days ago and the tracking still shows 'In Transit'. I needed this for an event tomorrow. What's going on?",
+    "gold_reply": "Hi,\n\nI completely understand your concern — you needed your order in time for your event and I can see tracking for order #ORD-8821 shows it's still in transit.\n\nI've flagged this with our logistics partner as an urgent inquiry. Unfortunately, carrier delays can sometimes occur without advance notice. While I cannot guarantee arrival by tomorrow, I've requested an expedited status check and you'll receive an update within 2 hours.\n\nIf the order doesn't arrive in time for your event, please contact us immediately and we'll arrange a priority replacement or a full refund — whichever you prefer.\n\nI'm so sorry this happened at such an important time. I'll personally follow up as soon as I hear back from the carrier.\n\nWarmly,\nCustomer Support"
+  },
+  {
+    "id": "seed_004",
+    "category": "cancellation",
+    "sentiment": "decided",
+    "urgency": "low",
+    "incoming_email": "I'd like to cancel my subscription. I'm not using the product enough to justify the cost. Please confirm cancellation and let me know about any final charges.",
+    "gold_reply": "Hi,\n\nThank you for letting us know — I'm sorry to hear the product hasn't been the right fit, and I completely respect your decision.\n\nI've processed your cancellation effective immediately. You won't be charged again. Your current access will remain active until the end of your billing period on [date].\n\nJust to confirm: there are no additional fees, no cancellation charges, and no minimum commitment. Your account is fully cancelled.\n\nIf you ever decide to return, your data will be preserved for 90 days and reactivation takes about 30 seconds.\n\nThank you for being a customer. If there's anything that would have made the product more valuable for you, I'd genuinely love to hear it.\n\nBest wishes,\nSupport Team"
+  },
+  {
+    "id": "seed_005",
+    "category": "positive_feedback",
+    "sentiment": "happy",
+    "urgency": "low",
+    "incoming_email": "Just wanted to say your support team is amazing. Sarah helped me resolve a complex billing issue in under 10 minutes last week. Really impressed!",
+    "gold_reply": "Hi,\n\nThank you so much for taking the time to share this — it genuinely made our day!\n\nI'll make sure Sarah and her manager know about your kind words. Recognition like this means so much to our team, especially when we know a tricky billing situation got sorted out quickly.\n\nWe truly appreciate your support and loyalty. If there's ever anything else we can help with, we're always here.\n\nWith gratitude,\nCustomer Experience Team"
+  },
+  {
+    "id": "seed_006",
+    "category": "angry_escalation",
+    "sentiment": "angry",
+    "urgency": "critical",
+    "incoming_email": "This is absolutely ridiculous. I've contacted you THREE times about the same problem and nothing has been fixed. I want to speak to a manager RIGHT NOW. Your company is a joke.",
+    "gold_reply": "Hi,\n\nI hear you, and I want to say first: I'm truly sorry. You should never have had to contact us three times for the same issue — that's a failure on our part, and I take full responsibility for making sure it gets resolved today.\n\nI'm escalating your case to a senior team member right now. You will receive a direct call or email from our escalations team within 1 hour.\n\nI've also pulled up your full contact history so the senior agent will have complete context and you won't have to repeat yourself.\n\nPlease know we take this seriously. You deserve better than what you've experienced, and we intend to fix this.\n\nSincerely,\nSenior Customer Support"
+  },
+  {
+    "id": "seed_007",
+    "category": "vague_ambiguous",
+    "sentiment": "neutral",
+    "urgency": "low",
+    "incoming_email": "Hi, I have a question about my account. Something doesn't look right but I'm not sure how to explain it.",
+    "gold_reply": "Hi,\n\nThank you for reaching out! I'd be happy to help you look into anything that seems off with your account.\n\nTo make sure I can investigate accurately, could you share a bit more detail? For example:\n- What part of your account doesn't look right? (e.g., billing, usage data, settings, profile)\n- Did you notice it after a specific action or did it appear unexpectedly?\n- Are you seeing any error messages?\n\nAny detail helps, even a rough description. I want to make sure we get to the bottom of this for you.\n\nLooking forward to hearing from you!\n\nBest,\nSupport Team"
+  },
+  {
+    "id": "seed_008",
+    "category": "refund_billing",
+    "sentiment": "confused",
+    "urgency": "medium",
+    "incoming_email": "I don't understand my invoice. There's a line item called 'Overage charges - Q2' for $47.50 that I didn't expect. Can someone explain this?",
+    "gold_reply": "Hi,\n\nThank you for flagging this — I'd be glad to explain the charge.\n\nThe 'Overage charges - Q2' line item appears when usage exceeds your plan's included limits during the quarter. Based on your account, in Q2 you used [X units] against a limit of [Y units], which triggered a one-time overage fee at our standard rate of $[rate]/unit.\n\nI've attached a breakdown of the specific usage dates to this email so you can verify the calculation. If any of those numbers look incorrect, please let me know and I'll have our billing team audit the records directly.\n\nIf you'd like to avoid overages in future, I can also walk you through upgrading to a plan with a higher usage cap. Would that be helpful?\n\nBest,\nBilling Support"
+  },
+  {
+    "id": "seed_009",
+    "category": "bug_report",
+    "sentiment": "frustrated",
+    "urgency": "high",
+    "incoming_email": "Your API is returning 500 errors intermittently on the /v2/users endpoint. This is breaking our production integration. We've been hitting this for 2 days. Our API key is active.",
+    "gold_reply": "Hi,\n\nThank you for the detailed report, and I sincerely apologize for the disruption to your production system — we understand how critical uptime is.\n\nI've immediately escalated this to our infrastructure team with high priority. I can confirm we've seen some instability on the /v2/users endpoint related to a backend database connection pool issue, and a fix is being deployed within the hour.\n\nIn the meantime, implementing exponential backoff with a maximum of 3 retries should reduce the impact. I'll send a follow-up email the moment the fix is confirmed live.\n\nFor future issues affecting production, you can also reach our emergency escalations line at [contact] — your account tier qualifies for 2-hour SLA support.\n\nAgain, I'm very sorry. We're on it.\n\nBest,\nTechnical Support"
+  },
+  {
+    "id": "seed_010",
+    "category": "shipping_delay",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "incoming_email": "Can you give me an update on order #ORD-5512? It's been 8 days and I haven't received it yet. The estimated delivery was 5-7 days.",
+    "gold_reply": "Hi,\n\nThank you for reaching out about order #ORD-5512. I'm sorry to hear it hasn't arrived yet — 8 days is beyond our standard delivery window and that's not acceptable.\n\nI've pulled up your order and can see it left our warehouse on schedule. The carrier tracking shows it's currently in your region. Based on the latest scan, delivery is expected within 1-2 business days.\n\nIf you haven't received it by [date + 2 days], please reply here and I'll initiate a replacement or refund with no questions asked.\n\nThank you for your patience, and I'm sorry for the wait.\n\nBest regards,\nFulfillment Support"
+  },
+  {
+    "id": "seed_011",
+    "category": "cancellation",
+    "sentiment": "frustrated",
+    "urgency": "medium",
+    "incoming_email": "I tried to cancel my account online but the cancel button on the settings page doesn't work. I don't want to be charged again next month. Please cancel it now.",
+    "gold_reply": "Hi,\n\nI'm really sorry you ran into that — a broken cancellation button is frustrating and completely understandable, especially when you're worried about being charged.\n\nI've manually cancelled your account on our end right now. You will not be charged again. If your next billing date falls within the next 48 hours, I've also flagged this to our billing team to ensure the charge is blocked at the gateway level.\n\nYou should receive a cancellation confirmation email within the next few minutes. Please keep it for your records.\n\nI've also filed a bug report for the cancel button so other customers don't hit the same issue. Thank you for letting us know.\n\nBest,\nAccount Support"
+  },
+  {
+    "id": "seed_012",
+    "category": "angry_escalation",
+    "sentiment": "angry",
+    "urgency": "critical",
+    "incoming_email": "I have been waiting 45 minutes in your chat queue. Your hold music cut out and I was disconnected AGAIN. This is the second time today. I demand compensation.",
+    "gold_reply": "Hi,\n\nI am so sorry. Waiting 45 minutes and being disconnected twice — that's a completely unacceptable experience and I want to fix this right now.\n\nFirst: I'm removing the queue entirely for you. You will be connected to a senior agent via direct callback within 15 minutes. Please reply with your best callback number and I will arrange this personally.\n\nSecond: as a goodwill gesture for the time you've lost today, I'm crediting your account with [X days/amount] immediately, no conditions.\n\nYou shouldn't have had to fight to get support, and I'm genuinely sorry we put you through this. Let's make it right.\n\nSincerely,\nSenior Support Manager"
+  },
+  {
+    "id": "seed_013",
+    "category": "positive_feedback",
+    "sentiment": "happy",
+    "urgency": "low",
+    "incoming_email": "I just wanted to let you know that your product has genuinely transformed how our team works. We've cut our reporting time by 60%. Thank you for building something so thoughtful.",
+    "gold_reply": "Hi,\n\nWow — a 60% reduction in reporting time is incredible, and hearing that it's made a real difference for your team is exactly why we build what we build. Thank you so much for sharing this.\n\nI'll make sure this feedback reaches our product team — stories like yours are the kind of validation that genuinely fuels our roadmap decisions.\n\nIf you'd ever be open to a quick case study or testimonial, we'd love to tell your story (entirely on your terms, of course).\n\nThank you for being such a wonderful customer. We're rooting for your team.\n\nWarmly,\nCustomer Success"
+  },
+  {
+    "id": "seed_014",
+    "category": "vague_ambiguous",
+    "sentiment": "anxious",
+    "urgency": "medium",
+    "incoming_email": "I think someone might have accessed my account without my permission. I'm not sure but some things look different. Please help.",
+    "gold_reply": "Hi,\n\nThank you for reaching out immediately — this is exactly the right thing to do if something feels off about your account.\n\nAs a precaution, I've temporarily locked your account to prevent any unauthorized activity while we investigate. I've also sent a password reset link to your registered email address.\n\nHere's what I need from you to help investigate:\n1. Approximately when did you first notice something looked different?\n2. What specifically looked different? (e.g., settings changed, unfamiliar activity in your history, different email on the account)\n\nWe take account security very seriously. Once you've reset your password, I'll conduct a full access log review and report back with our findings.\n\nPlease don't hesitate to respond — we're here to help.\n\nSecurely,\nSecurity Support Team"
+  },
+  {
+    "id": "seed_015",
+    "category": "bug_report",
+    "sentiment": "neutral",
+    "urgency": "low",
+    "incoming_email": "Minor issue: the date format on invoices is showing MM/DD/YYYY but I'm in Europe and would prefer DD/MM/YYYY. Is there a setting for this?",
+    "gold_reply": "Hi,\n\nGreat catch, and thank you for the feedback! We completely understand — date format preferences vary by region and the current default may not work for everyone.\n\nAt the moment, there isn't a self-serve setting for invoice date formatting, but it's on our roadmap. In the meantime, I've manually updated your account preference to DD/MM/YYYY — this will apply to all new invoices generated from today onward.\n\nIf you need historical invoices reformatted, just let me know which ones and I'll regenerate them for you.\n\nThank you again for flagging this — it helps us prioritize regional improvements.\n\nBest,\nProduct Support"
+  }
+]
